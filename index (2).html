@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ce8634c0e0e2e316677e08576e5479d5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ce8634c0e0e2e316677e08576e5479d5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ce8634c0e0e2e316677e08576e5479d5 = L.map(
+                "map_ce8634c0e0e2e316677e08576e5479d5",
+                {
+                    center: [57.5, 18.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0069bc677300cb6d67f0e895aa4beee5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0069bc677300cb6d67f0e895aa4beee5.addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+            var marker_07054ca6226f9ef547d13f03560739c0 = L.marker(
+                [57.6348, 18.2948],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_d2681a347464b2733349d529b61674e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba1cc17b39cfc03a6e72ceb5ae0eb291 = $(`<div id="html_ba1cc17b39cfc03a6e72ceb5ae0eb291" style="width: 100.0%; height: 100.0%;">Visby</div>`)[0];
+                popup_d2681a347464b2733349d529b61674e4.setContent(html_ba1cc17b39cfc03a6e72ceb5ae0eb291);
+            
+        
+
+        marker_07054ca6226f9ef547d13f03560739c0.bindPopup(popup_d2681a347464b2733349d529b61674e4)
+        ;
+
+        
+    
+    
+            var marker_71924e19bc96948be5c7538b0f1d0197 = L.marker(
+                [57.7066, 18.8039],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_343394a234b5e11a17d670dfd0fe893d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98772ee3cbc125a2c7c6d3229994dfa3 = $(`<div id="html_98772ee3cbc125a2c7c6d3229994dfa3" style="width: 100.0%; height: 100.0%;">Slite</div>`)[0];
+                popup_343394a234b5e11a17d670dfd0fe893d.setContent(html_98772ee3cbc125a2c7c6d3229994dfa3);
+            
+        
+
+        marker_71924e19bc96948be5c7538b0f1d0197.bindPopup(popup_343394a234b5e11a17d670dfd0fe893d)
+        ;
+
+        
+    
+    
+            var marker_bb02915acd1cb2641110a04dd557414a = L.marker(
+                [57.2367, 18.3742],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_e3f758248477070906403054256062ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b60e622017ced60093a40424e55ec81 = $(`<div id="html_5b60e622017ced60093a40424e55ec81" style="width: 100.0%; height: 100.0%;">Hemse</div>`)[0];
+                popup_e3f758248477070906403054256062ed.setContent(html_5b60e622017ced60093a40424e55ec81);
+            
+        
+
+        marker_bb02915acd1cb2641110a04dd557414a.bindPopup(popup_e3f758248477070906403054256062ed)
+        ;
+
+        
+    
+    
+            var marker_c07c1282652b7c51219bcd3d4cd1a126 = L.marker(
+                [56.9333, 18.256],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_8b06003eba078017ae228300cd3c3c16 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd8c787d91a4aaf9b4168d07ed67df1a = $(`<div id="html_fd8c787d91a4aaf9b4168d07ed67df1a" style="width: 100.0%; height: 100.0%;">Burgsvik</div>`)[0];
+                popup_8b06003eba078017ae228300cd3c3c16.setContent(html_fd8c787d91a4aaf9b4168d07ed67df1a);
+            
+        
+
+        marker_c07c1282652b7c51219bcd3d4cd1a126.bindPopup(popup_8b06003eba078017ae228300cd3c3c16)
+        ;
+
+        
+    
+    
+            var marker_23408c1c59a5f70e58e91146a7789b54 = L.marker(
+                [57.508, 18.449],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_6e348c9e70b39e3d1a6259d1ab4b20b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de8489eb9fc2e0143f654568ab36a25d = $(`<div id="html_de8489eb9fc2e0143f654568ab36a25d" style="width: 100.0%; height: 100.0%;">Roma</div>`)[0];
+                popup_6e348c9e70b39e3d1a6259d1ab4b20b4.setContent(html_de8489eb9fc2e0143f654568ab36a25d);
+            
+        
+
+        marker_23408c1c59a5f70e58e91146a7789b54.bindPopup(popup_6e348c9e70b39e3d1a6259d1ab4b20b4)
+        ;
+
+        
+    
+    
+            var marker_0519ba8b225c5d465a52facb77d0fe12 = L.marker(
+                [57.331, 18.707],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_a29f2c70b430f11957abd9f44b627200 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d2c891539a0ce3880691ce09bbaf106 = $(`<div id="html_5d2c891539a0ce3880691ce09bbaf106" style="width: 100.0%; height: 100.0%;">Ljugarn</div>`)[0];
+                popup_a29f2c70b430f11957abd9f44b627200.setContent(html_5d2c891539a0ce3880691ce09bbaf106);
+            
+        
+
+        marker_0519ba8b225c5d465a52facb77d0fe12.bindPopup(popup_a29f2c70b430f11957abd9f44b627200)
+        ;
+
+        
+    
+    
+            var marker_9e5998feedaedbe29b13c0f662a3e7b3 = L.marker(
+                [57.916, 19.13],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_e3c5fe9016dafc9fa7d1738362e4e767 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d06add62b4bab1e03482b93159ee79b = $(`<div id="html_4d06add62b4bab1e03482b93159ee79b" style="width: 100.0%; height: 100.0%;">Fårö</div>`)[0];
+                popup_e3c5fe9016dafc9fa7d1738362e4e767.setContent(html_4d06add62b4bab1e03482b93159ee79b);
+            
+        
+
+        marker_9e5998feedaedbe29b13c0f662a3e7b3.bindPopup(popup_e3c5fe9016dafc9fa7d1738362e4e767)
+        ;
+
+        
+    
+    
+            var marker_0096da744985e62d136b0c3343adca48 = L.marker(
+                [57.792, 18.537],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_e4a2f0116bece35fda3454f4da1fec3c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e96272df5385cfbbb69a5ff7ad2c886a = $(`<div id="html_e96272df5385cfbbb69a5ff7ad2c886a" style="width: 100.0%; height: 100.0%;">Stenkyrka</div>`)[0];
+                popup_e4a2f0116bece35fda3454f4da1fec3c.setContent(html_e96272df5385cfbbb69a5ff7ad2c886a);
+            
+        
+
+        marker_0096da744985e62d136b0c3343adca48.bindPopup(popup_e4a2f0116bece35fda3454f4da1fec3c)
+        ;
+
+        
+    
+    
+            var marker_0846fd60b69ea05cb385d1f8dbb51cde = L.marker(
+                [57.389, 18.205],
+                {
+}
+            ).addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+    
+        var popup_456f499481952b2702e277ddd85c68e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cfd1c336a137017123dab3a30129e10 = $(`<div id="html_6cfd1c336a137017123dab3a30129e10" style="width: 100.0%; height: 100.0%;">Klintehamn</div>`)[0];
+                popup_456f499481952b2702e277ddd85c68e1.setContent(html_6cfd1c336a137017123dab3a30129e10);
+            
+        
+
+        marker_0846fd60b69ea05cb385d1f8dbb51cde.bindPopup(popup_456f499481952b2702e277ddd85c68e1)
+        ;
+
+        
+    
+    
+            var tile_layer_ed272891bbe12667010b2efc32f8e5da = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ed272891bbe12667010b2efc32f8e5da.addTo(map_ce8634c0e0e2e316677e08576e5479d5);
+        
+</script>
+</html>
